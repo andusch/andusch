@@ -3,7 +3,7 @@
 # Ioan-Alexandru Scheusan
 
 **Andu** · first-year BSc (Hons) Computing and AI  
-[The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) · Timișoara, Romania
+[The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) · Hong Kong
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ioan-alexandru-scheusan/)
 
