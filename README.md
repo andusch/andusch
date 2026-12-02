@@ -22,12 +22,6 @@ I care most about AI, distributed systems, and computer networking, and I like b
 - **[DistriChat](https://github.com/andusch/distri-chat)** — non-blocking TCP chat in C++ with a custom binary protocol.
 - **[Gravity Simulation](https://github.com/andusch/gravity-simulation)** — real-time N-body engine in C++ / OpenGL using RK4 integration.
 
-## A few things I'm proud of
-
-- International Young Physicists’ Tournament — Romanian National Team (Budapest, 2024); Gold at the Balkan Tournament Phase (Sofia, 2023 & 2024)
-- Applied Informatics Olympiad, National Phase — Bronze in Computer Networking (Bucharest, 2024)
-- I-FEST2 — Honourable Mention, engineering track (Tunisia, 2024)
-
 ## Stack
 
 <div align="center">
