@@ -5,8 +5,6 @@
 **Andu** · first-year BSc (Hons) Computing and AI  
 [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) · Hong Kong
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ioan-alexandru-scheusan-422223302/)
-
 I care most about AI, distributed systems, and computer networking, and I like building tools you can actually explain and audit.
 
 </div>
